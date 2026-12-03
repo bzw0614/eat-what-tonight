@@ -1,0 +1,134 @@
+# 「今晚吃什么」MVP 接口联调示例
+# 适用 IntelliJ HTTP Client / VS Code REST Client
+# 先启动后端（local profile），再把登录返回的 token 填到下面对应变量
+
+@base = http://127.0.0.1:8080/api/v1
+@tokenA = 替换为 A 的 token
+@tokenB = 替换为 B 的 token
+@inviteCode = 替换为空间邀请码
+@planId = 替换为计划 ID
+@listId = 替换为清单 ID
+@itemId = 替换为清单项 ID
+
+### 健康检查
+GET {{base}}/health
+
+### A 登录（本地 mock）
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{ "code": "mock:user-a", "nickname": "小林" }
+
+### B 登录
+POST {{base}}/auth/login
+Content-Type: application/json
+
+{ "code": "mock:user-b", "nickname": "小周" }
+
+### A 创建空间
+POST {{base}}/spaces
+Authorization: Bearer {{tokenA}}
+Content-Type: application/json
+
+{ "name": "我们的小家" }
+
+### B 用邀请码加入
+POST {{base}}/spaces/join
+Authorization: Bearer {{tokenB}}
+Content-Type: application/json
+
+{ "inviteCode": "{{inviteCode}}" }
+
+### 当前空间
+GET {{base}}/spaces/current
+Authorization: Bearer {{tokenA}}
+
+### 食材字典
+GET {{base}}/ingredients
+Authorization: Bearer {{tokenA}}
+
+### 菜谱列表
+GET {{base}}/recipes?page=1&size=10
+Authorization: Bearer {{tokenA}}
+
+### 菜谱详情
+GET {{base}}/recipes/1
+Authorization: Bearer {{tokenA}}
+
+### 随机推荐
+GET {{base}}/recipes/recommend?count=3
+Authorization: Bearer {{tokenA}}
+
+### 创建晚餐计划（当天固定用例日期）
+POST {{base}}/meal-plans
+Authorization: Bearer {{tokenA}}
+Content-Type: application/json
+
+{
+  "planDate": "2026-10-23",
+  "servings": 2,
+  "remark": "少放辣",
+  "items": [ { "recipeId": 1 }, { "recipeId": 2 } ]
+}
+
+### 计划列表（历史）
+GET {{base}}/meal-plans?status=COMPLETED&page=1&size=10
+Authorization: Bearer {{tokenA}}
+
+### 计划详情
+GET {{base}}/meal-plans/{{planId}}
+Authorization: Bearer {{tokenA}}
+
+### 修改草稿（version 取详情返回值）
+PUT {{base}}/meal-plans/{{planId}}
+Authorization: Bearer {{tokenA}}
+Content-Type: application/json
+
+{
+  "servings": 3,
+  "items": [ { "recipeId": 1 }, { "recipeId": 2 } ],
+  "version": 0
+}
+
+### 确认菜单
+POST {{base}}/meal-plans/{{planId}}/confirm
+Authorization: Bearer {{tokenA}}
+Content-Type: application/json
+
+{ "version": 1 }
+
+### 生成采购清单（幂等，可重复调用）
+POST {{base}}/meal-plans/{{planId}}/shopping-list
+Authorization: Bearer {{tokenA}}
+
+### 清单详情
+GET {{base}}/shopping-lists/{{listId}}
+Authorization: Bearer {{tokenB}}
+
+### 标记已购
+PATCH {{base}}/shopping-lists/{{listId}}/items/{{itemId}}
+Authorization: Bearer {{tokenB}}
+Content-Type: application/json
+
+{ "status": "PURCHASED" }
+
+### 标记家里已有
+PATCH {{base}}/shopping-lists/{{listId}}/items/{{itemId}}
+Authorization: Bearer {{tokenB}}
+Content-Type: application/json
+
+{ "status": "SKIPPED", "skipReason": "OWNED" }
+
+### 撤回为草稿
+POST {{base}}/meal-plans/{{planId}}/reopen
+Authorization: Bearer {{tokenA}}
+Content-Type: application/json
+
+{ "version": 2 }
+
+### 完成晚餐
+POST {{base}}/meal-plans/{{planId}}/complete
+Authorization: Bearer {{tokenA}}
+Content-Type: application/json
+
+{ "version": 2 }

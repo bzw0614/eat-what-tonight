@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/dinner_plan_test?createDatabaseIfNotExist=true&useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:root}
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+
+app:
+  redis:
+    enabled: false
+  rate-limit:
+    enabled: false
+  jwt:
+    secret: ${APP_JWT_SECRET:test-secret-at-least-32-bytes-long!!}
+  wx:
+    mock-enabled: true

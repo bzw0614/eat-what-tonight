@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1420" viewBox="0 0 1500 1420">
+<rect width="1500" height="1420" fill="#FAF7F1"/>
+<text x="60" y="46" font-size="26" fill="#1F3529" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">「今晚吃什么」业务流程图</text>
+<text x="60" y="80" font-size="11.5" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">选菜 → 定菜单 → 确认 → 采购 → 完成 → 归档；菱形为判断，虚线为可选/回退路径</text>
+<rect x="60" y="110" width="1380" height="340" rx="12" fill="#FBF7EC"/>
+<text x="82" y="132" font-size="10.5" fill="#8A7F66" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">阶段一 · 准备</text>
+<rect x="60" y="470" width="1380" height="380" rx="12" fill="#FBF7EC"/>
+<text x="82" y="492" font-size="10.5" fill="#8A7F66" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">阶段二 · 计划</text>
+<rect x="60" y="870" width="1380" height="480" rx="12" fill="#FBF7EC"/>
+<text x="82" y="892" font-size="10.5" fill="#8A7F66" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">阶段三 · 采购与完成</text>
+<rect x="360" y="140" width="280" height="54" rx="27" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="500.0" y="160.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">微信登录</text>
+<text x="500.0" y="177.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">uni.login → POST /auth/login</text>
+<polygon points="500,222.0 635.0,278 500,334.0 365.0,278" fill="#FFFCF1" stroke="#A8792F" stroke-width="1.6"/>
+<text x="500" y="278" font-size="10" fill="#4A3A1E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">已有空间？</text>
+<rect x="360" y="368" width="280" height="54" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="500.0" y="388.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">创建空间 / 邀请码加入</text>
+<text x="500.0" y="405.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">初始化 21 种默认食材</text>
+<polyline points="500,194 500,222" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500,194 500,222" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,222 496.53403614899366,214.2387440073454 503.46596385100634,214.2387440073454" fill="#6F7E73"/>
+<polyline points="500,334 500,368" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500,334 500,368" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,368 496.53403614899366,360.23874400734536 503.46596385100634,360.23874400734536" fill="#6F7E73"/>
+<text x="512" y="351" font-size="9" fill="#A8792F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">否</text>
+<polyline points="635,278 720,278 720,430 500,430" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="635,278 720,278 720,430 500,430" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,430 507.76125599265464,426.53403614899366 507.76125599265464,433.46596385100634" fill="#6F7E73"/>
+<text x="650" y="264" font-size="9" fill="#A8792F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">是</text>
+<polyline points="500,422 500,470" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500,422 500,470" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,470 496.53403614899366,462.23874400734536 503.46596385100634,462.23874400734536" fill="#6F7E73"/>
+<rect x="1130" y="150" width="300" height="130" rx="9" fill="#FFFFFF" stroke="#B9AE95" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="1146" y="172" font-size="10.5" fill="#1F3529" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">菜谱与食材维护</text>
+<text x="1146" y="188" font-size="8" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">首次使用 / 新增菜品时（可选）</text>
+<text x="1146" y="210" font-size="8.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">食材：名称 / 分类 / 单位 / 常备</text>
+<text x="1146" y="229" font-size="8.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">分类：空间级，名称 1–8 字</text>
+<text x="1146" y="248" font-size="8.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">菜谱：封面 / 配方 / 有序步骤</text>
+<polyline points="1270,280 1270,440 700,440 700,498 640,498" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1270,280 1270,440 700,440 700,498 640,498" fill="none" stroke="#8A7F66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="640,498 647.7612559926546,494.53403614899366 647.7612559926546,501.46596385100634" fill="#8A7F66"/>
+<text x="1000" y="430" font-size="8.2" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">维护后去选菜</text>
+<rect x="360" y="470" width="280" height="56" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="500.0" y="491.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">选菜</text>
+<text x="500.0" y="508.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">分类 / 搜索 / 随机推荐</text>
+<polyline points="500,526 500,560" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500,526 500,560" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,560 496.53403614899366,552.2387440073454 503.46596385100634,552.2387440073454" fill="#6F7E73"/>
+<rect x="360" y="560" width="280" height="56" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="500.0" y="581.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">今晚菜单</text>
+<text x="500.0" y="598.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">人数 1–4 · 菜品 1–12 · 备注</text>
+<polyline points="500,616 500,644" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500,616 500,644" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,644 496.53403614899366,636.2387440073454 503.46596385100634,636.2387440073454" fill="#6F7E73"/>
+<polygon points="500,644.0 635.0,700 500,756.0 365.0,700" fill="#FFFCF1" stroke="#A8792F" stroke-width="1.6"/>
+<text x="500" y="700" font-size="10" fill="#4A3A1E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">确认菜单？</text>
+<rect x="760" y="674" width="250" height="52" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="885.0" y="693.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">保存草稿</text>
+<text x="885.0" y="710.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">DRAFT，可继续编辑</text>
+<polyline points="635,700 760,700" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="635,700 760,700" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="760,700 752.2387440073454,703.4659638510063 752.2387440073454,696.5340361489937" fill="#6F7E73"/>
+<text x="700" y="686" font-size="9" fill="#A8792F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">否</text>
+<polyline points="885,674 885,600 640,600" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="885,674 885,600 640,600" fill="none" stroke="#8A7F66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="640,600 647.7612559926546,596.5340361489937 647.7612559926546,603.4659638510063" fill="#8A7F66"/>
+<text x="742" y="588" font-size="8.2" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">继续编辑</text>
+<polyline points="500,756 500,790" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500,756 500,790" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,790 496.53403614899366,782.2387440073454 503.46596385100634,782.2387440073454" fill="#6F7E73"/>
+<text x="512" y="773" font-size="9" fill="#A8792F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">是</text>
+<rect x="360" y="790" width="280" height="56" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="500.0" y="811.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">确认菜单</text>
+<text x="500.0" y="828.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">DRAFT → CONFIRMED</text>
+<rect x="80" y="780" width="240" height="56" rx="9" fill="#FFF8F6" stroke="#B0806A" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="200" y="800" font-size="10.5" fill="#7A4A38" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">撤回为草稿</text>
+<text x="200" y="818" font-size="8.3" fill="#8A6A58" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">删除已有采购清单</text>
+<polyline points="360,818 320,818" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="360,818 320,818" fill="none" stroke="#B0806A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="320,818 327.76125599265464,814.5340361489937 327.76125599265464,821.4659638510063" fill="#B0806A"/>
+<polyline points="200,780 200,600 360,600" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="200,780 200,600 360,600" fill="none" stroke="#B0806A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="360,600 352.23874400734536,603.4659638510063 352.23874400734536,596.5340361489937" fill="#B0806A"/>
+<text x="210" y="588" font-size="8.2" fill="#8A6A58" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">改菜重来</text>
+<rect x="1130" y="560" width="300" height="160" rx="9" fill="#FFFFFF" stroke="#B9AE95" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="1146" y="582" font-size="10.5" fill="#1F3529" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">冰箱（并行）</text>
+<text x="1146" y="606" font-size="8.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">存入 / 调整 / 取出（可新增食材）</text>
+<text x="1146" y="626" font-size="8.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">临期提醒（expiry_date）</text>
+<text x="1146" y="646" font-size="8.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">按现有食材推荐菜谱</text>
+<polyline points="1130,592 1080,592 1080,515 640,515" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1130,592 1080,592 1080,515 640,515" fill="none" stroke="#8A7F66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="640,515 647.7612559926546,511.53403614899366 647.7612559926546,518.4659638510063" fill="#8A7F66"/>
+<text x="880" y="503" font-size="8.2" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">按现有食材推荐</text>
+<polyline points="500,846 500,874" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="500,846 500,874" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="500,874 496.53403614899366,866.2387440073454 503.46596385100634,866.2387440073454" fill="#6F7E73"/>
+<polygon points="500,874.0 640.0,930 500,986.0 360.0,930" fill="#FFFCF1" stroke="#A8792F" stroke-width="1.6"/>
+<text x="500" y="930" font-size="10" fill="#4A3A1E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">同时生成清单？</text>
+<rect x="760" y="904" width="290" height="56" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="905.0" y="925.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">生成采购清单</text>
+<text x="905.0" y="942.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">合并 / 缩放 / 取整 · 幂等</text>
+<polyline points="640,930 760,930" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="640,930 760,930" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="760,930 752.2387440073454,933.4659638510063 752.2387440073454,926.5340361489937" fill="#6F7E73"/>
+<text x="700" y="916" font-size="9" fill="#A8792F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">是</text>
+<rect x="80" y="920" width="250" height="80" rx="9" fill="#FBFAF6" stroke="#B9AE95" stroke-width="1.3" stroke-dasharray="4 3"/>
+<text x="96" y="942" font-size="10" fill="#5B5546" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">暂不生成</text>
+<text x="96" y="962" font-size="8.2" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">计划页可稍后手动生成</text>
+<text x="96" y="980" font-size="8.2" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">（首次确认则不产生清单）</text>
+<polyline points="360,930 330,930" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="360,930 330,930" fill="none" stroke="#8A7F66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="330,930 337.76125599265464,926.5340361489937 337.76125599265464,933.4659638510063" fill="#8A7F66"/>
+<text x="344" y="916" font-size="9" fill="#A8792F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">否</text>
+<polyline points="905,960 905,1000" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="905,960 905,1000" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="905,1000 901.5340361489937,992.2387440073454 908.4659638510063,992.2387440073454" fill="#6F7E73"/>
+<rect x="760" y="1000" width="290" height="56" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="905.0" y="1021.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">采购勾选</text>
+<text x="905.0" y="1038.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">PENDING → PURCHASED / SKIPPED</text>
+<polyline points="905,1056 905,1090" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="905,1056 905,1090" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="905,1090 901.5340361489937,1082.2387440073453 908.4659638510063,1082.2387440073453" fill="#6F7E73"/>
+<rect x="760" y="1090" width="290" height="56" rx="9" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="905.0" y="1111.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">完成晚餐</text>
+<text x="905.0" y="1128.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">CONFIRMED → COMPLETED · 清单 DONE</text>
+<polyline points="905,1146 905,1180" fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="905,1146 905,1180" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="905,1180 901.5340361489937,1172.2387440073453 908.4659638510063,1172.2387440073453" fill="#6F7E73"/>
+<rect x="760" y="1180" width="290" height="54" rx="27" fill="#FFFFFF" stroke="#294634" stroke-width="1.6"/>
+<text x="905.0" y="1200.0" font-size="11" fill="#1F3529" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">归档到最近晚餐</text>
+<text x="905.0" y="1217.0" font-size="8.3" fill="#8A8275" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">历史列表可回看</text>
+<rect x="80" y="1050" width="330" height="200" rx="10" fill="#FFFDF7" stroke="#DCD4C2" stroke-width="1.1"/>
+<text x="98" y="1074" font-size="10.5" fill="#1F3529" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">关键计算与规则</text>
+<circle cx="100" cy="1100" r="2.1" fill="#A8792F"/>
+<text x="110" y="1100" font-size="8.5" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">数量 = 配方数量 × 用餐人数 ÷ 基准人数</text>
+<circle cx="100" cy="1126" r="2.1" fill="#A8792F"/>
+<text x="110" y="1126" font-size="8.5" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">计数单位向上取整；克/毫升 HALF_UP 2 位</text>
+<circle cx="100" cy="1152" r="2.1" fill="#A8792F"/>
+<text x="110" y="1152" font-size="8.5" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">常备食材默认跳过（PANTRY），可恢复</text>
+<circle cx="100" cy="1178" r="2.1" fill="#A8792F"/>
+<text x="110" y="1178" font-size="8.5" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">一份计划一份清单，重复生成为更新</text>
+<circle cx="100" cy="1204" r="2.1" fill="#A8792F"/>
+<text x="110" y="1204" font-size="8.5" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">撤回后重新确认：旧清单已删除，重新生成</text>
+<polyline points="60,1372 110,1372" fill="none" stroke="#6F7E73" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="110,1372 102,1368 102,1376" fill="#6F7E73"/>
+<text x="120" y="1372" font-size="9" fill="#5B5546" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">主流程</text>
+<polyline points="190,1372 240,1372" fill="none" stroke="#8A7F66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<polygon points="240,1372 232,1368 232,1376" fill="#8A7F66"/>
+<text x="250" y="1372" font-size="9" fill="#5B5546" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">可选 / 回退</text>
+<polygon points="330,1360.0 352.0,1372 330,1384.0 308.0,1372" fill="#FFFCF1" stroke="#A8792F" stroke-width="1.6"/>
+<text x="330" y="1372" font-size="10" fill="#4A3A1E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700"></text>
+<text x="362" y="1372" font-size="9" fill="#5B5546" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">判断</text>
+<text x="60" y="1398" font-size="8.8" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">状态说明：计划 DRAFT → CONFIRMED → COMPLETED；撤回会删除采购清单，重新确认时可再次生成（旧清单的已购状态不保留）。</text>
+</svg>

@@ -1,0 +1,116 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      "^t-(.*)": "@tdesign/uniapp/$1/$1.vue"
+    }
+  },
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "今晚吃什么",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/recipes/index",
+      "style": {
+        "navigationBarTitleText": "选菜"
+      }
+    },
+    {
+      "path": "pages/fridge/index",
+      "style": {
+        "navigationBarTitleText": "冰箱",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/space/index",
+      "style": {
+        "navigationBarTitleText": "我们"
+      }
+    },
+    {
+      "path": "pages/wallet/index",
+      "style": {
+        "navigationBarTitleText": "爱的小金库"
+      }
+    },
+    {
+      "path": "pages/recipe-detail/index",
+      "style": {
+        "navigationBarTitleText": "菜谱详情"
+      }
+    },
+    {
+      "path": "pages/recipe-edit/index",
+      "style": {
+        "navigationBarTitleText": "添加菜品"
+      }
+    },
+    {
+      "path": "pages/category/index",
+      "style": {
+        "navigationBarTitleText": "分类管理"
+      }
+    },
+    {
+      "path": "pages/plan/index",
+      "style": {
+        "navigationBarTitleText": "今晚菜单"
+      }
+    },
+    {
+      "path": "pages/shopping/index",
+      "style": {
+        "navigationBarTitleText": "采购清单"
+      }
+    },
+    {
+      "path": "pages/history/index",
+      "style": {
+        "navigationBarTitleText": "最近晚餐"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#969184",
+    "selectedColor": "#294634",
+    "backgroundColor": "#fffdf9",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "今天",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/recipes/index",
+        "text": "选菜",
+        "iconPath": "static/tabbar/recipes.png",
+        "selectedIconPath": "static/tabbar/recipes-active.png"
+      },
+      {
+        "pagePath": "pages/fridge/index",
+        "text": "冰箱",
+        "iconPath": "static/tabbar/fridge.png",
+        "selectedIconPath": "static/tabbar/fridge-active.png"
+      },
+      {
+        "pagePath": "pages/space/index",
+        "text": "我们",
+        "iconPath": "static/tabbar/space.png",
+        "selectedIconPath": "static/tabbar/space-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "今晚吃什么",
+    "navigationBarBackgroundColor": "#1f3529",
+    "backgroundColor": "#f4efe5"
+  }
+}

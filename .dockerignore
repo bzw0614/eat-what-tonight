@@ -1,0 +1,8 @@
+target/
+frontend/
+docs/
+.git/
+.idea/
+*.log
+uploads/
+.env

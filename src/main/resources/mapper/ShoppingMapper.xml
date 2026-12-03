@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dinnerplan.shopping.mapper.ShoppingMapper">
+
+    <!-- 幂等：plan_id 唯一，重复生成只更新版本与时间，不新增记录 -->
+    <insert id="upsertList">
+        INSERT INTO shopping_list
+            (space_id, plan_id, status, plan_version, generated_at)
+        VALUES
+            (#{spaceId}, #{planId}, 'ACTIVE', #{planVersion}, NOW()) AS vals
+        ON DUPLICATE KEY UPDATE
+            plan_version = vals.plan_version,
+            generated_at = NOW(),
+            status = 'ACTIVE',
+            completed_at = NULL
+    </insert>
+
+    <select id="selectIngredientRows" resultType="com.dinnerplan.shopping.domain.PlanIngredientRow">
+        SELECT mpi.recipe_id AS recipe_id,
+               r.base_servings AS base_servings,
+               ri.ingredient_id AS ingredient_id,
+               i.name AS name,
+               i.category AS category,
+               i.unit AS unit,
+               i.is_pantry AS pantry,
+               ri.quantity AS quantity
+        FROM meal_plan_item mpi
+        JOIN recipe r ON r.id = mpi.recipe_id
+        JOIN recipe_ingredient ri ON ri.recipe_id = r.id
+        JOIN ingredient i ON i.id = ri.ingredient_id
+        WHERE mpi.plan_id = #{planId}
+        ORDER BY mpi.sort ASC, mpi.id ASC, ri.sort ASC, ri.id ASC
+    </select>
+
+    <!-- 只更新数量/单位/常备标记，不覆盖 status / skip_reason / note / purchased_at -->
+    <insert id="upsertItems">
+        INSERT INTO shopping_list_item
+            (list_id, ingredient_id, required_qty, unit, status, skip_reason, is_pantry)
+        VALUES
+        <foreach collection="items" item="it" separator=",">
+            (#{it.listId}, #{it.ingredientId}, #{it.requiredQty}, #{it.unit},
+             #{it.status}, #{it.skipReason}, #{it.pantry})
+        </foreach>
+        AS vals
+        ON DUPLICATE KEY UPDATE
+            required_qty = vals.required_qty,
+            unit = vals.unit,
+            is_pantry = vals.is_pantry
+    </insert>
+
+    <delete id="deleteMissingIngredients">
+        DELETE FROM shopping_list_item
+        WHERE list_id = #{listId}
+        <if test="ingredientIds != null and ingredientIds.size() > 0">
+            AND ingredient_id NOT IN
+            <foreach collection="ingredientIds" item="ingredientId" open="(" separator="," close=")">
+                #{ingredientId}
+            </foreach>
+        </if>
+    </delete>
+
+    <select id="selectItemVOs" resultType="com.dinnerplan.shopping.vo.ShoppingItemVO">
+        SELECT sli.id, sli.ingredient_id, i.name, i.category,
+               sli.required_qty, sli.unit, sli.status, sli.skip_reason,
+               sli.is_pantry AS pantry, sli.note, sli.purchased_at
+        FROM shopping_list_item sli
+        JOIN ingredient i ON i.id = sli.ingredient_id
+        WHERE sli.list_id = #{listId}
+        ORDER BY FIELD(i.category, 'VEGETABLE', 'MEAT', 'SEAFOOD', 'EGG_DAIRY',
+                       'STAPLE', 'SEASONING', 'OTHER'),
+                 i.name ASC
+    </select>
+</mapper>

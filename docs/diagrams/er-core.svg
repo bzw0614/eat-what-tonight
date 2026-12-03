@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1780" height="1290" viewBox="0 0 1780 1290">
+<rect width="1780" height="1290" fill="#FAF7F1"/>
+<text x="60" y="46" font-size="25" fill="#1F3529" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">ER 图 · 核心业务域（13 张表）</text>
+<text x="60" y="80" font-size="11.5" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">身份与空间、空间食材与冰箱、菜谱、晚餐计划与采购清单；仅列验收关注的主键 / 外键 / 关键字段，完整定义见 db/schema.sql</text>
+<polyline points="550.0,266 550.0,330" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,266 550.0,330" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.0,330 1752,330" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.0,330 1752,330" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="633.5" y="309.356" width="173.0" height="15.288000000000002" rx="4.41" fill="#FFFFFF"/>
+<text x="720.0" y="317" font-size="9.8" fill="#5E6C62" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">space_id → couple_space（1 : N）</text>
+<polyline points="210.0,330 210.0,390" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.0,330 210.0,390" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.0,390 214.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.0,390 210.0,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="210.0,390 205.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,330 550.0,390" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,330 550.0,390" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,390 554.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,390 550.0,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,390 545.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,330 890.0,390" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,330 890.0,390" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,390 894.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,390 890.0,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,390 885.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1230.0,330 1230.0,390" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1230.0,330 1230.0,390" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1230.0,390 1234.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1230.0,390 1230.0,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1230.0,390 1225.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,330 1570.0,390" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,330 1570.0,390" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,390 1574.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,390 1570.0,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,390 1565.5,379.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1058,330 1058,640 890.0,640 890.0,670" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1058,330 1058,640 890.0,640 890.0,670" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,670 894.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,670 890.0,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="890.0,670 885.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1752,330 1752,745 1720,748.0" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1752,330 1752,745 1720,748.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1720,748.0 1731.372009675771,751.4536062216431" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1720,748.0 1730.9519764866523,746.9732522043763" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1720,748.0 1730.5319432975334,742.4928981871095" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,180.2 42,180 42,468 60,468.0" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,180.2 42,180 42,468 60,468.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,468.0 49.0,463.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,468.0 49.0,468.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="60,468.0 49.0,472.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="700,479.5 740,479.5" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="700,479.5 740,479.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="740,479.5 729.0,475.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="740,479.5 729.0,479.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="740,479.5 729.0,484.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,569 550.0,670" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,569 550.0,670" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,670 554.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,670 550.0,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="550.0,670 545.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1185.0,523 1185,600 956.0,600 956.0,670" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1185.0,523 1185,600 956.0,600 956.0,670" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="956.0,670 960.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="956.0,670 956.0,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="956.0,670 951.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="845.0,849 845,900 390,900 390,751 400,748.0" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="845.0,849 845,900 390,900 390,751 400,748.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,748.0 388.1708453775188,746.8506084577347" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,748.0 389.46391086256733,751.1608267412298" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,748.0 390.7569763476159,755.471045024725" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="926.0,849 926.0,950" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="926.0,849 926.0,950" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="926.0,950 930.5,939.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="926.0,950 926.0,939.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="926.0,950 921.5,939.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1040,740 1080,740" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1040,740 1080,740" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1080,740 1069.0,735.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1080,740 1069.0,740.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1080,740 1069.0,744.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1510.0,569 1510,648 1245,648 1245.0,670" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1510.0,569 1510,648 1245,648 1245.0,670" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1245.0,670 1249.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1245.0,670 1245.0,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1245.0,670 1240.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,569 1570.0,670" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,569 1570.0,670" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,670 1574.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,670 1570.0,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,670 1565.5,659.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,826 1570.0,950" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,826 1570.0,950" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,950 1574.5,939.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,950 1570.0,939.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1570.0,950 1565.5,939.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1525.0,1129 1540,1182 372,1182 372,540 400,479.5" fill="none" stroke="#FFFFFF" stroke-width="4.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1525.0,1129 1540,1182 372,1182 372,540 400,479.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,479.5 391.29605959922117,487.5926770292463" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,479.5 395.37989893418376,489.48271837435294" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="400,479.5 399.46373826914635,491.37275971945957" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60" y="110" width="300" height="156" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="60" y="110" width="300" height="32" rx="9" fill="#3E5A46"/>
+<rect x="60" y="126.0" width="300" height="16.0" fill="#3E5A46"/>
+<text x="72" y="126.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">app_user</text>
+<text x="136.0" y="126.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">用户</text>
+<rect x="69" y="146.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="82.5" y="153.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="105" y="153.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="349" y="153.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="61" y="165" width="298" height="23" fill="#FBF9F3"/>
+<rect x="69" y="169.5" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="82.5" y="176.8" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="105" y="176.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">openid</text>
+<text x="349" y="176.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(64)</text>
+<text x="105" y="199.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">nickname</text>
+<text x="349" y="199.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(32)</text>
+<rect x="61" y="211" width="298" height="23" fill="#FBF9F3"/>
+<text x="105" y="222.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">avatar_url</text>
+<text x="349" y="222.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(512)</text>
+<text x="105" y="245.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">created_at</text>
+<text x="349" y="245.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DATETIME</text>
+<rect x="400" y="110" width="300" height="156" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="400" y="110" width="300" height="32" rx="9" fill="#3E5A46"/>
+<rect x="400" y="126.0" width="300" height="16.0" fill="#3E5A46"/>
+<text x="412" y="126.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">couple_space</text>
+<text x="504.0" y="126.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">双人空间</text>
+<rect x="409" y="146.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="422.5" y="153.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="445" y="153.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="689" y="153.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="401" y="165" width="298" height="23" fill="#FBF9F3"/>
+<rect x="409" y="169.5" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="422.5" y="176.8" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="445" y="176.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">invite_code</text>
+<text x="689" y="176.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">CHAR(6)</text>
+<text x="445" y="199.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">name</text>
+<text x="689" y="199.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(32)</text>
+<rect x="401" y="211" width="298" height="23" fill="#FBF9F3"/>
+<text x="445" y="222.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">member_count</text>
+<text x="689" y="222.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">TINYINT</text>
+<text x="445" y="245.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">created_at</text>
+<text x="689" y="245.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DATETIME</text>
+<rect x="60" y="390" width="300" height="156" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="60" y="390" width="300" height="32" rx="9" fill="#3E5A46"/>
+<rect x="60" y="406.0" width="300" height="16.0" fill="#3E5A46"/>
+<text x="72" y="406.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">couple_space_member</text>
+<text x="213.0" y="406.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">空间成员</text>
+<rect x="69" y="426.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="82.5" y="433.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="105" y="433.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="349" y="433.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="61" y="445" width="298" height="23" fill="#FBF9F3"/>
+<rect x="69" y="449.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="82.5" y="456.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="105" y="456.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">space_id</text>
+<text x="349" y="456.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ couple_space</text>
+<rect x="69" y="472.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="82.5" y="479.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="105" y="479.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">user_id</text>
+<text x="349" y="479.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ app_user</text>
+<rect x="61" y="491" width="298" height="23" fill="#FBF9F3"/>
+<text x="105" y="502.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">member_role</text>
+<text x="349" y="502.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<text x="105" y="525.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">joined_at</text>
+<text x="349" y="525.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DATETIME</text>
+<rect x="400" y="390" width="300" height="179" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="400" y="390" width="300" height="32" rx="9" fill="#7A6A33"/>
+<rect x="400" y="406.0" width="300" height="16.0" fill="#7A6A33"/>
+<text x="412" y="406.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">ingredient</text>
+<text x="490.0" y="406.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">空间食材</text>
+<rect x="409" y="426.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="422.5" y="433.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="445" y="433.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="689" y="433.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="401" y="445" width="298" height="23" fill="#FBF9F3"/>
+<rect x="409" y="449.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="422.5" y="456.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="445" y="456.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">space_id</text>
+<text x="689" y="456.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ couple_space</text>
+<rect x="409" y="472.5" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="422.5" y="479.8" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="445" y="479.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">name</text>
+<text x="689" y="479.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(32)</text>
+<rect x="401" y="491" width="298" height="23" fill="#FBF9F3"/>
+<text x="445" y="502.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">category</text>
+<text x="689" y="502.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<text x="445" y="525.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">unit</text>
+<text x="689" y="525.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(8)</text>
+<rect x="401" y="537" width="298" height="23" fill="#FBF9F3"/>
+<text x="445" y="548.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">is_pantry</text>
+<text x="689" y="548.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">TINYINT(1)</text>
+<rect x="740" y="390" width="300" height="179" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="740" y="390" width="300" height="32" rx="9" fill="#7A6A33"/>
+<rect x="740" y="406.0" width="300" height="16.0" fill="#7A6A33"/>
+<text x="752" y="406.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">fridge_item</text>
+<text x="837.0" y="406.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">冰箱库存</text>
+<rect x="749" y="426.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="762.5" y="433.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="785" y="433.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1029" y="433.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="741" y="445" width="298" height="23" fill="#FBF9F3"/>
+<rect x="749" y="449.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="762.5" y="456.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="785" y="456.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">space_id</text>
+<text x="1029" y="456.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ couple_space</text>
+<rect x="749" y="472.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="762.5" y="479.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="785" y="479.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">ingredient_id</text>
+<text x="1029" y="479.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ ingredient</text>
+<rect x="741" y="491" width="298" height="23" fill="#FBF9F3"/>
+<text x="785" y="502.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">zone</text>
+<text x="1029" y="502.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<text x="785" y="525.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">quantity</text>
+<text x="1029" y="525.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DECIMAL(10,2)</text>
+<rect x="741" y="537" width="298" height="23" fill="#FBF9F3"/>
+<text x="785" y="548.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">expiry_date</text>
+<text x="1029" y="548.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DATE</text>
+<rect x="1080" y="390" width="300" height="133" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="1080" y="390" width="300" height="32" rx="9" fill="#9A5838"/>
+<rect x="1080" y="406.0" width="300" height="16.0" fill="#9A5838"/>
+<text x="1092" y="406.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">recipe_category</text>
+<text x="1205.0" y="406.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">菜谱分类</text>
+<rect x="1089" y="426.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="1102.5" y="433.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="1125" y="433.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1369" y="433.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="1081" y="445" width="298" height="23" fill="#FBF9F3"/>
+<rect x="1089" y="449.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1102.5" y="456.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1125" y="456.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">space_id</text>
+<text x="1369" y="456.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ couple_space</text>
+<rect x="1089" y="472.5" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="1102.5" y="479.8" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="1125" y="479.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">name</text>
+<text x="1369" y="479.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<rect x="1081" y="491" width="298" height="23" fill="#FBF9F3"/>
+<text x="1125" y="502.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">sort</text>
+<text x="1369" y="502.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">INT</text>
+<rect x="1420" y="390" width="300" height="179" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="1420" y="390" width="300" height="32" rx="9" fill="#3A5F76"/>
+<rect x="1420" y="406.0" width="300" height="16.0" fill="#3A5F76"/>
+<text x="1432" y="406.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">meal_plan</text>
+<text x="1503.0" y="406.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">晚餐计划</text>
+<rect x="1429" y="426.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="1442.5" y="433.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="1465" y="433.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1709" y="433.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="1421" y="445" width="298" height="23" fill="#FBF9F3"/>
+<rect x="1429" y="449.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1442.5" y="456.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1465" y="456.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">space_id</text>
+<text x="1709" y="456.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ couple_space</text>
+<rect x="1429" y="472.5" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="1442.5" y="479.8" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="1465" y="479.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">plan_date</text>
+<text x="1709" y="479.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DATE</text>
+<rect x="1421" y="491" width="298" height="23" fill="#FBF9F3"/>
+<text x="1465" y="502.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">servings</text>
+<text x="1709" y="502.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">TINYINT</text>
+<text x="1465" y="525.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">status</text>
+<text x="1709" y="525.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<rect x="1421" y="537" width="298" height="23" fill="#FBF9F3"/>
+<text x="1465" y="548.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">version</text>
+<text x="1709" y="548.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">INT</text>
+<rect x="400" y="670" width="300" height="156" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="400" y="670" width="300" height="32" rx="9" fill="#9A5838"/>
+<rect x="400" y="686.0" width="300" height="16.0" fill="#9A5838"/>
+<text x="412" y="686.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">recipe_ingredient</text>
+<text x="539.0" y="686.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">菜谱配方</text>
+<rect x="409" y="706.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="422.5" y="713.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="445" y="713.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="689" y="713.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="401" y="725" width="298" height="23" fill="#FBF9F3"/>
+<rect x="409" y="729.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="422.5" y="736.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="445" y="736.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">recipe_id</text>
+<text x="689" y="736.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ recipe</text>
+<rect x="409" y="752.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="422.5" y="759.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="445" y="759.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">ingredient_id</text>
+<text x="689" y="759.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ ingredient</text>
+<rect x="401" y="771" width="298" height="23" fill="#FBF9F3"/>
+<text x="445" y="782.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">quantity</text>
+<text x="689" y="782.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DECIMAL(10,2)</text>
+<text x="445" y="805.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">sort</text>
+<text x="689" y="805.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">INT</text>
+<rect x="740" y="670" width="300" height="179" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="740" y="670" width="300" height="32" rx="9" fill="#9A5838"/>
+<rect x="740" y="686.0" width="300" height="16.0" fill="#9A5838"/>
+<text x="752" y="686.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">recipe</text>
+<text x="802.0" y="686.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">菜谱</text>
+<rect x="749" y="706.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="762.5" y="713.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="785" y="713.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1029" y="713.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="741" y="725" width="298" height="23" fill="#FBF9F3"/>
+<rect x="749" y="729.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="762.5" y="736.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="785" y="736.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">space_id</text>
+<text x="1029" y="736.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ couple_space</text>
+<rect x="749" y="752.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="762.5" y="759.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="785" y="759.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">category_id</text>
+<text x="1029" y="759.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ recipe_category</text>
+<rect x="741" y="771" width="298" height="23" fill="#FBF9F3"/>
+<text x="785" y="782.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">name</text>
+<text x="1029" y="782.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(64)</text>
+<text x="785" y="805.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">base_servings</text>
+<text x="1029" y="805.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">TINYINT</text>
+<rect x="741" y="817" width="298" height="23" fill="#FBF9F3"/>
+<text x="785" y="828.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">status</text>
+<text x="1029" y="828.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<rect x="1080" y="670" width="300" height="133" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="1080" y="670" width="300" height="32" rx="9" fill="#3A5F76"/>
+<rect x="1080" y="686.0" width="300" height="16.0" fill="#3A5F76"/>
+<text x="1092" y="686.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">meal_plan_item</text>
+<text x="1198.0" y="686.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">计划菜品</text>
+<rect x="1089" y="706.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="1102.5" y="713.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="1125" y="713.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1369" y="713.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="1081" y="725" width="298" height="23" fill="#FBF9F3"/>
+<rect x="1089" y="729.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1102.5" y="736.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1125" y="736.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">plan_id</text>
+<text x="1369" y="736.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ meal_plan</text>
+<rect x="1089" y="752.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1102.5" y="759.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1125" y="759.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">recipe_id</text>
+<text x="1369" y="759.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ recipe</text>
+<rect x="1081" y="771" width="298" height="23" fill="#FBF9F3"/>
+<text x="1125" y="782.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">sort</text>
+<text x="1369" y="782.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">INT</text>
+<rect x="1420" y="670" width="300" height="156" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="1420" y="670" width="300" height="32" rx="9" fill="#3A5F76"/>
+<rect x="1420" y="686.0" width="300" height="16.0" fill="#3A5F76"/>
+<text x="1432" y="686.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">shopping_list</text>
+<text x="1531.0" y="686.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">采购清单</text>
+<rect x="1429" y="706.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="1442.5" y="713.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="1465" y="713.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1709" y="713.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="1421" y="725" width="298" height="23" fill="#FBF9F3"/>
+<rect x="1429" y="729.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1442.5" y="736.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1465" y="736.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">space_id</text>
+<text x="1709" y="736.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ couple_space</text>
+<rect x="1429" y="752.5" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="1442.5" y="759.8" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="1465" y="759.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">plan_id</text>
+<text x="1709" y="759.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ meal_plan</text>
+<rect x="1421" y="771" width="298" height="23" fill="#FBF9F3"/>
+<text x="1465" y="782.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">status</text>
+<text x="1709" y="782.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<text x="1465" y="805.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">plan_version</text>
+<text x="1709" y="805.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">INT</text>
+<rect x="740" y="950" width="300" height="133" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="740" y="950" width="300" height="32" rx="9" fill="#9A5838"/>
+<rect x="740" y="966.0" width="300" height="16.0" fill="#9A5838"/>
+<text x="752" y="966.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">recipe_step</text>
+<text x="837.0" y="966.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">烹饪步骤</text>
+<rect x="749" y="986.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="762.5" y="993.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="785" y="993.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1029" y="993.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="741" y="1005" width="298" height="23" fill="#FBF9F3"/>
+<rect x="749" y="1009.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="762.5" y="1016.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="785" y="1016.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">recipe_id</text>
+<text x="1029" y="1016.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ recipe</text>
+<rect x="749" y="1032.5" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="762.5" y="1039.8" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="785" y="1039.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">step_no</text>
+<text x="1029" y="1039.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">SMALLINT</text>
+<rect x="741" y="1051" width="298" height="23" fill="#FBF9F3"/>
+<text x="785" y="1062.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">content</text>
+<text x="1029" y="1062.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(500)</text>
+<rect x="1420" y="950" width="300" height="179" rx="9" fill="#FFFFFF" stroke="#D5CCB8" stroke-width="1.2"/>
+<rect x="1420" y="950" width="300" height="32" rx="9" fill="#3A5F76"/>
+<rect x="1420" y="966.0" width="300" height="16.0" fill="#3A5F76"/>
+<text x="1432" y="966.0" font-size="12.5" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace" font-weight="700">shopping_list_item</text>
+<text x="1566.0" y="966.5" font-size="10.8" fill="#FFFFFF" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" fill-opacity="0.86">清单项</text>
+<rect x="1429" y="986.5" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="1442.5" y="993.8" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="1465" y="993.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">id</text>
+<text x="1709" y="993.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">BIGINT</text>
+<rect x="1421" y="1005" width="298" height="23" fill="#FBF9F3"/>
+<rect x="1429" y="1009.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1442.5" y="1016.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1465" y="1016.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">list_id</text>
+<text x="1709" y="1016.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ shopping_list</text>
+<rect x="1429" y="1032.5" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1442.5" y="1039.8" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1465" y="1039.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">ingredient_id</text>
+<text x="1709" y="1039.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">→ ingredient</text>
+<rect x="1421" y="1051" width="298" height="23" fill="#FBF9F3"/>
+<text x="1465" y="1062.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">required_qty</text>
+<text x="1709" y="1062.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">DECIMAL(10,2)</text>
+<text x="1465" y="1085.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">status</text>
+<text x="1709" y="1085.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<rect x="1421" y="1097" width="298" height="23" fill="#FBF9F3"/>
+<text x="1465" y="1108.5" font-size="11.2" fill="#26241F" text-anchor="start" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">skip_reason</text>
+<text x="1709" y="1108.5" font-size="9.2" fill="#A59D8D" text-anchor="end" dominant-baseline="central" font-family="Consolas, 'Courier New', monospace">VARCHAR(16)</text>
+<rect x="60" y="670" width="300" height="272" rx="10" fill="#FFFDF7" stroke="#DCD4C2" stroke-width="1.2"/>
+<text x="78" y="694" font-size="12.5" fill="#1F3529" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">核心约束（验收要点）</text>
+<circle cx="82" cy="722" r="2.2" fill="#3A5F76"/>
+<text x="92" y="722" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">1 个用户最多属于 1 个空间</text>
+<circle cx="82" cy="749" r="2.2" fill="#3A5F76"/>
+<text x="92" y="749" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">1 个空间最多 2 人（CHECK）</text>
+<circle cx="82" cy="776" r="2.2" fill="#3A5F76"/>
+<text x="92" y="776" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">食材名在空间内唯一</text>
+<circle cx="82" cy="803" r="2.2" fill="#3A5F76"/>
+<text x="92" y="803" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">冰箱一种食材一行，zone 表存放区</text>
+<circle cx="82" cy="830" r="2.2" fill="#3A5F76"/>
+<text x="92" y="830" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">每天最多 1 份计划（space + date）</text>
+<circle cx="82" cy="857" r="2.2" fill="#3A5F76"/>
+<text x="92" y="857" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">1 份计划最多 1 张清单</text>
+<circle cx="82" cy="884" r="2.2" fill="#3A5F76"/>
+<text x="92" y="884" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">plan.version ≠ list.plan_version 即 stale</text>
+<circle cx="82" cy="911" r="2.2" fill="#3A5F76"/>
+<text x="92" y="911" font-size="10.4" fill="#4A463C" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">菜谱分类必须属于同一空间（复合外键）</text>
+<rect x="1080" y="100" width="640" height="185" rx="10" fill="#FFFDF7" stroke="#DCD4C2" stroke-width="1.2"/>
+<text x="1098" y="124" font-size="13" fill="#1F3529" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">图例</text>
+<rect x="1098" y="144" width="27" height="14" rx="4" fill="#F7E8C6"/>
+<text x="1111.5" y="151.4" font-size="8.5" fill="#8B5E14" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">PK</text>
+<text x="1132" y="151.4" font-size="10.5" fill="#55503F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">主键</text>
+<rect x="1188" y="144" width="27" height="14" rx="4" fill="#E2ECF6"/>
+<text x="1201.5" y="151.4" font-size="8.5" fill="#2E5A83" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">FK</text>
+<text x="1222" y="151.4" font-size="10.5" fill="#55503F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">外键（箭头指向父表）</text>
+<rect x="1098" y="168" width="27" height="14" rx="4" fill="#EFE5F4"/>
+<text x="1111.5" y="175.4" font-size="8.5" fill="#6A4A7E" text-anchor="middle" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif" font-weight="700">UK</text>
+<text x="1132" y="175.4" font-size="10.5" fill="#55503F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">唯一键（含联合唯一）</text>
+<polyline points="1098,200 1150,200" fill="none" stroke="#6F7E73" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1150,200 1139.0,195.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1150,200 1139.0,200.0" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1150,200 1139.0,204.5" fill="none" stroke="#6F7E73" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1162" y="200" font-size="10.5" fill="#55503F" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">1 : N 外键关联，箭头端为「多」</text>
+<text x="1098" y="228" font-size="10.2" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">表头颜色对应业务域：绿=身份/空间　黄=食材　橙=菜谱　蓝=计划/清单</text>
+<text x="1098" y="247" font-size="10.2" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">本图 space_id 外键均指向 couple_space，ON DELETE CASCADE</text>
+<text x="60" y="1208" font-size="10" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">约束要点：ingredient UNIQUE(space_id,name) · fridge_item UNIQUE(space_id,ingredient_id) · meal_plan UNIQUE(space_id,plan_date) · shopping_list UNIQUE(plan_id) · recipe(space_id,category_id) 复合外键</text>
+<text x="60" y="1232" font-size="10" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">联合唯一：couple_space_member(user_id) · recipe_category(space_id,name) · recipe_ingredient(recipe_id,ingredient_id) · recipe_step(recipe_id,step_no) · meal_plan_item(plan_id,recipe_id) · shopping_list_item(list_id,ingredient_id)</text>
+<text x="60" y="1256" font-size="10" fill="#8A8275" text-anchor="start" dominant-baseline="central" font-family="'Microsoft YaHei', 'Segoe UI', sans-serif">状态：meal_plan DRAFT → CONFIRMED → COMPLETED · shopping_list ACTIVE/DONE · 清单项 PENDING/PURCHASED/SKIPPED（SKIPPED 需 skip_reason）· recipe / ingredient ENABLED/DISABLED</text>
+</svg>

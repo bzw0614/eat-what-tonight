@@ -1,0 +1,28 @@
+{
+  "name": "今晚吃什么",
+  "appid": "",
+  "description": "双人晚餐计划与采购清单",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "vueVersion": "3",
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true,
+      "postcss": true
+    },
+    "usingComponents": true,
+    "optimization": {
+      "subPackages": true
+    }
+  },
+  "h5": {
+    "title": "今晚吃什么",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}

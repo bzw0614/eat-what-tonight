@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dinnerplan.recipe.mapper.RecipeMapper">
+
+    <sql id="cardColumns">
+        r.id, r.name, c.name AS category, r.image_url, r.cook_minutes, r.base_servings,
+        r.status,
+        (SELECT COUNT(*) FROM recipe_ingredient ri WHERE ri.recipe_id = r.id) AS ingredient_count
+    </sql>
+
+    <sql id="enabledVisibility">
+        r.status = 'ENABLED' AND r.space_id = #{spaceId}
+    </sql>
+
+    <select id="selectCards" resultType="com.dinnerplan.recipe.vo.RecipeCardVO">
+        SELECT <include refid="cardColumns"/>
+        FROM recipe r
+        JOIN recipe_category c ON c.id = r.category_id AND c.space_id = r.space_id
+        WHERE <include refid="enabledVisibility"/>
+        <if test="categoryId != null">
+            AND r.category_id = #{categoryId}
+        </if>
+        <if test="keyword != null and keyword != ''">
+            AND r.name LIKE CONCAT('%', #{keyword}, '%')
+        </if>
+        ORDER BY r.id ASC
+        LIMIT #{offset}, #{size}
+    </select>
+
+    <select id="countCards" resultType="long">
+        SELECT COUNT(*)
+        FROM recipe r
+        JOIN recipe_category c ON c.id = r.category_id AND c.space_id = r.space_id
+        WHERE <include refid="enabledVisibility"/>
+        <if test="categoryId != null">
+            AND r.category_id = #{categoryId}
+        </if>
+        <if test="keyword != null and keyword != ''">
+            AND r.name LIKE CONCAT('%', #{keyword}, '%')
+        </if>
+    </select>
+
+    <select id="selectDetail" resultType="com.dinnerplan.recipe.vo.RecipeDetailVO">
+        SELECT r.id, r.name, c.name AS category, r.image_url, r.cook_minutes, r.base_servings,
+               r.description, r.status
+        FROM recipe r
+        JOIN recipe_category c ON c.id = r.category_id AND c.space_id = r.space_id
+        WHERE r.id = #{id}
+          AND r.space_id = #{spaceId}
+    </select>
+
+    <select id="selectIngredients" resultType="com.dinnerplan.recipe.vo.RecipeIngredientVO">
+        SELECT ri.ingredient_id, i.name, i.category, ri.quantity, i.unit,
+               i.is_pantry AS pantry
+        FROM recipe_ingredient ri
+        JOIN ingredient i ON i.id = ri.ingredient_id
+        WHERE ri.recipe_id = #{recipeId}
+        ORDER BY ri.sort ASC, ri.id ASC
+    </select>
+
+    <select id="selectRecommendCards" resultType="com.dinnerplan.recipe.vo.RecipeCardVO">
+        SELECT <include refid="cardColumns"/>
+        FROM recipe r
+        JOIN recipe_category c ON c.id = r.category_id AND c.space_id = r.space_id
+        WHERE <include refid="enabledVisibility"/>
+        <if test="excludedIds != null and excludedIds.size() > 0">
+            AND r.id NOT IN
+            <foreach collection="excludedIds" item="excludedId" open="(" separator="," close=")">
+                #{excludedId}
+            </foreach>
+        </if>
+        ORDER BY RAND()
+        LIMIT #{limit}
+    </select>
+
+    <select id="selectRecentRecipeIds" resultType="long">
+        SELECT DISTINCT mpi.recipe_id
+        FROM meal_plan_item mpi
+        JOIN meal_plan mp ON mp.id = mpi.plan_id
+        WHERE mp.space_id = #{spaceId}
+          AND mp.status = 'COMPLETED'
+          AND mp.plan_date &gt;= DATE_SUB(CURDATE(), INTERVAL #{recentDays} DAY)
+    </select>
+</mapper>

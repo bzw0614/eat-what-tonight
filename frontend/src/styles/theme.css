@@ -1,0 +1,73 @@
+﻿/* 鏆栫背鐧?+ 榧犲熬鑽夌豢涓婚锛氳鐩?TDesign CSS 鍙橀噺锛屼笉鏀圭粍浠舵簮鐮?*/
+page,
+.page {
+  color-scheme: light;
+  --td-brand-color: #294634 !important;
+  --td-brand-color-active: #1f3529 !important;
+  --td-brand-color-disabled: #aec2b1 !important;
+  --td-brand-color-light: #e4eee5 !important;
+  --td-brand-color-focus: #d9e7da !important;
+  --td-brand-color-hover: #1f3529 !important;
+  --td-success-color: #294634 !important;
+  --td-success-color-1: #e4eee5 !important;
+  --td-warning-color: #c98a3c !important;
+  --td-warning-color-1: #f7ecda !important;
+  --td-error-color: #c45c4a !important;
+  --td-error-color-1: #f8e7e2 !important;
+  --td-text-color-primary: #2f332f !important;
+  --td-text-color-secondary: #6f6f66 !important;
+  --td-text-color-placeholder: #a9a99e !important;
+  --td-bg-color-page: #f6f2ea !important;
+  --td-bg-color-container: #fffdf9 !important;
+  --td-bg-color-secondarycontainer: #f1ece2 !important;
+  --td-border-level-1-color: #eee7da !important;
+  --td-border-level-2-color: #e3dccd !important;
+  --td-radius-default: 16rpx !important;
+  --td-radius-round: 999rpx !important;
+}
+
+.t-button--theme-primary {
+  --td-button-primary-bg-color: #294634 !important;
+  --td-button-primary-border-color: #294634 !important;
+  --td-button-primary-active-bg-color: #1f3529 !important;
+  --td-button-primary-active-border-color: #1f3529 !important;
+  --td-button-primary-hover-bg-color: #1f3529 !important;
+}
+
+/* 缁熶竴娴呰壊鏍囩閰嶈壊锛岄伩鍏嶈窡闅忕郴缁熸繁鑹叉ā寮?*/
+.t-tag--light.t-tag--default {
+  color: #6f6f66 !important;
+  background-color: #f1ece2 !important;
+  border-color: #f1ece2 !important;
+}
+
+.t-tag--light.t-tag--primary {
+  color: #4f7355 !important;
+  background-color: #e4eee5 !important;
+  border-color: #e4eee5 !important;
+}
+
+.t-tag--light.t-tag--success {
+  color: #4f7355 !important;
+  background-color: #e4eee5 !important;
+  border-color: #e4eee5 !important;
+}
+
+.t-tag--light.t-tag--warning {
+  color: #9a651f !important;
+  background-color: #f7ecda !important;
+  border-color: #f7ecda !important;
+}
+
+.t-tag--light.t-tag--danger {
+  color: #a14434 !important;
+  background-color: #f8e7e2 !important;
+  border-color: #f8e7e2 !important;
+}
+
+.t-tag--dark.t-tag--success {
+  color: #fffdf9 !important;
+  background-color: #294634 !important;
+  border-color: #294634 !important;
+}
+

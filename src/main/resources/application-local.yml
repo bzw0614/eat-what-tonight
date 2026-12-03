@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:123456}
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+app:
+  jwt:
+    secret: ${APP_JWT_SECRET:local-dev-secret-at-least-32-bytes-long}
+  wx:
+    mock-enabled: true
+
+logging:
+  level:
+    com.dinnerplan: DEBUG
