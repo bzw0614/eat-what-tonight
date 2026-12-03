@@ -2,19 +2,7 @@
 
 两个人共同生活的「选菜 → 定菜单 → 算食材 → 采购 → 完成 → 留档」闭环。后端 Spring Boot 3 + MySQL 8，前端 uni-app（Vue 3）+ TDesign UniApp，微信小程序端。
 
-> 本仓库是 `docs/00-overview.md` ～ `docs/05-plan.md` 设计文档的**第一版可运行实现**。设计基线、接口与验收口径保持与文档一致；实现状态与偏差见 [docs/06-delivery.md](docs/06-delivery.md)。
->
 > 从零部署、环境变量、微信配置和升级回滚见 [DEPLOYMENT.md](DEPLOYMENT.md)。
-
-## 当前状态
-
-| 项 | 状态 |
-| --- | --- |
-| 数据库 22 张表；每个空间 21 种默认食材 | ✅ 已落盘并执行；菜谱、分类、食材、冰箱由用户自行维护 |
-| 后端 37 个已验收接口（含退出空间/移除成员；积分·卡券脚手架未计入） | ✅ 已实现 |
-| 微信小程序 11 个页面（uni-app + TDesign） | ✅ 已实现，`build:mp-weixin` 通过 |
-| 接口端到端测试 | ✅ `scripts/smoke_test.py`：**260 项检查全部通过**（S1–S3、幂等、并发、自动重建、菜谱/分类/食材/冰箱管理、跨空间） |
-| 微信真机 / AppID / 提审 | ⛔ 未执行（需要真实 AppID、HTTPS 域名与微信开发者工具登录） |
 
 ## 技术栈
 
@@ -142,8 +130,6 @@ $env:REDIS_ENABLED="false"
 $env:RATE_LIMIT_ENABLED="false"
 ```
 
-`application-test.yml` 已默认关闭 Redis 和限流。当前仓库不保留 `src/test` 测试类，发布前使用 `mvn package -DskipTests`，接口验收使用 `scripts/smoke_test.py`。
-
 ### 2.2 Docker 部署（自用，外部 MySQL）
 
 ```powershell
@@ -226,25 +212,6 @@ app:
 
 也可以不建文件，直接通过环境变量 `DB_USER`、`DB_PASSWORD`、`APP_JWT_SECRET`、`WX_APP_ID`、`WX_APP_SECRET` 注入。仓库里的 `application-local.yml` 只保留本地开发默认值。
 
-### 4. 运行验收
-
-```powershell
-# 后端需先启动（local profile）
-python scripts/smoke_test.py
-```
-
-`smoke_test.py` 每次使用带时间戳的新 mock 账号，不污染既有空间；覆盖登录、空间上限、菜谱/分类创建与管理、菜谱步骤、计划状态机、数量合并、清单幂等、勾选、撤回确认自动重建、菜谱删除/跨空间隔离、并发生成、并发抢位、404 等 260 项检查。
-
-## 前端性能约束
-
-- `mp-weixin` 生产包约 **0.62MB**，主包低于微信 2MB 限制，暂不需要分包。
-- 首页“今日计划”和“推荐”采用并行请求，减少首屏串行等待。
-- 菜谱支持有序烹饪步骤，最多 20 步，也可不填步骤、只保存食材；新增/编辑时可添加下一步和删除步骤，详情按顺序展示。
-- 菜谱封面图片走 `lazy-load`，无图时直接渲染首字占位，不内置预置菜谱图片。
-- 高频操作按钮使用原生 `view` + `tap`，TDesign 只保留复杂控件，减少自定义组件层级与事件开销。
-- 共享页面（今天 / 今晚菜单 / 采购清单 / 冰箱）每 10 秒静默轮询一次，页面隐藏或退出即停止，不新增依赖。
-- 不引入新的运行时依赖；动画只保留按钮按压和轻量淡入。
-
 ## 接口一览
 
 基地址：`http://127.0.0.1:8080/api/v1`，除登录/健康检查外均需 `Authorization: Bearer <JWT>`。
@@ -294,9 +261,6 @@ python scripts/smoke_test.py
 ```json
 { "code": 0, "message": "ok", "data": {}, "requestId": "...", "timestamp": "2026-10-24 20:00:00" }
 ```
-
-错误码与字段口径见 [docs/04-api.md](docs/04-api.md)。前端对 `40101` 自动重新登录一次，`40904` 刷新详情，`40905` 打开已有计划。
-
 ## 关键业务规则
 
 - 数量：`配方数量 × 用餐人数 ÷ 菜谱基准人数`；按标准食材 ID 合并。
@@ -318,9 +282,9 @@ python scripts/smoke_test.py
 
 固定验收用例（2 人，番茄炒蛋 + 番茄牛腩）：清单 8 项；番茄 700 克、鸡蛋 3 个、牛腩 500 克、姜 10 克；食用油 25 毫升、盐 6 克、白糖 5 克、生抽 15 毫升（后 4 项常备跳过）。3 人时番茄 1050 克、鸡蛋 5 个。
 
-## 截图（H5 预览，仅用于布局冒烟）
+## 截图（H5 预览）
 
-> 目标端是微信小程序；以下截图来自同一套 uni-app 代码的 H5 预览（390×844），用于快速检查布局与交互，不代表首版承诺 H5。
+> 目标端是微信小程序；以下截图来自同一套 uni-app 代码的 H5 预览（390×844），用于快速检查布局与交互
 
 | 首页 | 选菜 |
 | --- | --- |
@@ -333,83 +297,6 @@ python scripts/smoke_test.py
 | 菜谱详情 | 空间 |
 | --- | --- |
 | ![菜谱详情](docs/screenshots/recipe-detail.png) | ![空间](docs/screenshots/space.png) |
-
-## 常见问题
-
-### `npm : 无法将“npm”项识别为 cmdlet...`
-
-Node 没有加入 PATH。先确认：
-
-```powershell
-node -v
-npm.cmd -v
-```
-
-如果找不到，把 Node 安装目录（例如 `D:\DevOps\nodejs`）加入当前用户 PATH 后**重新打开终端**：
-
-```powershell
-$nodeDir = "D:\DevOps\nodejs"
-$userPath = [Environment]::GetEnvironmentVariable("Path", "User")
-if (($userPath -split ';') -notcontains $nodeDir) {
-    [Environment]::SetEnvironmentVariable("Path", "$nodeDir;$userPath", "User")
-}
-```
-
-### `npm.ps1，因为在此系统上禁止运行脚本`
-
-PowerShell 执行策略拦截了 `npm.ps1`。两种处理任选其一：
-
-```powershell
-# 方式一：改用 npm.cmd（推荐，不修改系统策略）
-npm.cmd install
-npm.cmd run dev:mp-weixin
-
-# 方式二：允许当前用户运行本地脚本
-Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
-```
-
-### `npm install` 报找不到 `package.json`
-
-前端工程在 `frontend/` 子目录，命令必须在其中执行：
-
-```powershell
-cd frontend
-npm.cmd install
-```
-
-## 已知限制与偏差
-
-1. **Node 版本**：依赖锁定的 uni-app 发布版要求 Node ≥22.12.0；设计文档写的 Node 20 不再满足。
-2. **H5 预览工具**：为视觉冒烟增加了 `@dcloudio/uni-h5` 与 local profile 下的 CORS 配置；H5 不是首版支持端。
-3. **图片**：不内置菜谱图片；支持在添加/编辑菜品时拍照或从相册上传封面，图片缺失时前端显示菜名首字。
-4. **TDesign 组件**：实际使用 `t-button`、`t-tag`、`t-cell`、`t-dialog`、`t-search`、`t-stepper`、`t-textarea`、`t-date-time-picker`；分类切换使用自定义 chip（避免 `t-tabs` 在 uni-app 下的面板限制），清单勾选使用自定义圆形勾选（避免 `t-checkbox` block 布局在窄屏下遮挡文字）。
-5. **真机未完整验收**：已配置 AppID，但真机扫码需要小程序体验成员权限，提审尚未执行；本地 mock 登录仅 `local` profile 生效，生产启动强制校验。
-6. **单账号演示**：开发环境默认 mock `user-a`；双人流程已由后端 E2E 覆盖（A/B 两个 mock 账号），前端双账号需改 `VITE_MOCK_CODE` 或用真实微信账号。
-7. 多空间、菜品步骤编辑的批量操作、订阅消息等仍不在当前范围；退出空间与移除成员已支持。菜谱支持从食材库/冰箱选择、直接新增食材和上传封面。
-
-## 架构图与 ER 图
-
-验收用图示由 `scripts/gen_diagrams.py` 生成（PNG @2x + SVG），说明与表清单见 [docs/08-diagrams.md](docs/08-diagrams.md)：
-
-- [系统架构图](docs/diagrams/architecture.png)（[SVG](docs/diagrams/architecture.svg)）
-- [软件架构图（分层与包依赖）](docs/diagrams/software-architecture.png)（[SVG](docs/diagrams/software-architecture.svg)）
-- [ER 图 · 核心业务域（13 张表）](docs/diagrams/er-core.png)（[SVG](docs/diagrams/er-core.svg)）
-- [ER 图 · 激励域（11 张表）](docs/diagrams/er-wallet.png)（[SVG](docs/diagrams/er-wallet.svg)）
-
-重新生成：`python scripts/gen_diagrams.py`。
-
-交付文档（按验收目录组织）：
-
-- [产品需求文档（PRD）](docs/delivery/01-产品设计/产品需求文档.md)
-- [功能清单（xlsx）](docs/delivery/01-产品设计/功能清单.xlsx)
-- [业务流程图](docs/delivery/01-产品设计/业务流程图.png)
-- [系统架构设计（图示文档）](docs/delivery/03-系统设计/系统架构设计.md)
-- [部署说明](DEPLOYMENT.md)
-- [环境配置说明](docs/delivery/环境配置说明.md)
-
-## 交付说明
-
-分阶段验收矩阵、测试命令与实测结果、与设计文档的逐项对照见 [docs/06-delivery.md](docs/06-delivery.md)。
 
 ## License
 
